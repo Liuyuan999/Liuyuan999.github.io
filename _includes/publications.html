@@ -23,11 +23,7 @@
           <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
           <p class="home-publications__authors">
           {%- for name in paper.authors -%}
-            {%- assign profile = paper.profiles[forloop.index0] -%}
-            {%- capture author -%}
-              {%- if name == "Liuyuan Jiang" -%}<strong>{{ name | escape }}</strong>{%- else -%}{{ name | escape }}{%- endif -%}
-            {%- endcapture -%}
-            {%- if profile -%}<a href="{{ profile | escape }}">{{ author }}</a>{%- else -%}{{ author }}{%- endif -%}
+            {%- if name == "Liuyuan Jiang" -%}<strong>{{ name | escape }}</strong>{%- else -%}{{ name | escape }}{%- endif -%}
             {%- if paper.equal_contribution contains name -%}<sup aria-label="equal contribution">*</sup>{%- endif -%}
             {%- unless forloop.last -%}, {% endunless -%}
           {%- endfor -%}

@@ -18,13 +18,6 @@
         "project": "bigap",
         "venue_url": "https://openreview.net/forum?id=gvdDKcsWdu",
         "pdf": "https://openreview.net/pdf?id=gvdDKcsWdu",
-        "profiles": [
-          "https://openreview.net/profile?id=~Liuyuan_Jiang1",
-          "https://openreview.net/profile?id=~Daiyuan_Li3",
-          "https://openreview.net/profile?id=~Chen-Chia_Chang1",
-          "https://openreview.net/profile?id=~Wan-Hsuan_Lin1",
-          "https://openreview.net/profile?id=~Lisha_Chen1"
-        ],
         "equal_contribution": [
           "Liuyuan Jiang",
           "Daiyuan Li"
