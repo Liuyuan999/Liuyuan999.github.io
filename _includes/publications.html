@@ -10,14 +10,13 @@
     <h2 id="publications-{{ group.kind }}">{{ group.heading | escape }}</h2>
     <ul class="home-publications__list">
       {% for paper in group.papers %}
-      <li id="publication-{{ paper.id }}" class="home-publications__paper{% if paper.status == 'Accepted' %} home-publications__paper--accepted{% endif %}">
+      <li id="publication-{{ paper.id }}" class="home-publications__paper">
         <div class="home-publications__record">
           {% if paper.venue_url %}
           <a class="home-publications__venue home-publications__venue--{{ group.kind }}" href="{{ paper.venue_url | escape }}">{{ paper.venue | escape }}</a>
           {% else %}
           <span class="home-publications__venue home-publications__venue--{{ group.kind }}">{{ paper.venue | escape }}</span>
           {% endif %}
-          {% if paper.status %}<span class="home-publications__status">{{ paper.status | escape }}</span>{% endif %}
           {% if paper.arxiv_id %}<span class="home-publications__status">arXiv:{{ paper.arxiv_id | escape }}</span>{% endif %}
         </div>
         <div class="home-publications__description">
