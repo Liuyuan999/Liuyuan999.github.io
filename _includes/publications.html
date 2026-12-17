@@ -24,20 +24,15 @@
           <p class="home-publications__authors">
           {%- for name in paper.authors -%}
             {%- assign profile = paper.profiles[forloop.index0] -%}
-            {%- assign affiliation = paper.affiliation_numbers[forloop.index0] -%}
             {%- capture author -%}
               {%- if name == "Liuyuan Jiang" -%}<strong>{{ name | escape }}</strong>{%- else -%}{{ name | escape }}{%- endif -%}
             {%- endcapture -%}
             {%- if profile -%}<a href="{{ profile | escape }}">{{ author }}</a>{%- else -%}{{ author }}{%- endif -%}
-            {%- if affiliation -%}<sup>{{ affiliation }}</sup>{%- endif -%}
+            {%- if paper.equal_contribution contains name -%}<sup aria-label="equal contribution">*</sup>{%- endif -%}
             {%- unless forloop.last -%}, {% endunless -%}
           {%- endfor -%}
           </p>
-          {% if paper.affiliations %}
-          <p class="home-publications__affiliations">
-            {% for affiliation in paper.affiliations %}<span><sup>{{ forloop.index }}</sup> {{ affiliation | escape }}</span>{% endfor %}
-          </p>
-          {% endif %}
+          {% if paper.equal_contribution %}<p class="home-publications__credit">* Equal contribution.</p>{% endif %}
           {% if paper.project or paper.pdf or paper.code %}
           <div class="home-publications__links">
             {% if paper.project %}<a href="{{ collection_url }}papers/{{ paper.project }}/">Project page</a>{% endif %}

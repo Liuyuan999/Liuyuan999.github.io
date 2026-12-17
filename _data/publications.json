@@ -25,18 +25,9 @@
           "https://openreview.net/profile?id=~Wan-Hsuan_Lin1",
           "https://openreview.net/profile?id=~Lisha_Chen1"
         ],
-        "affiliation_numbers": [
-          1,
-          2,
-          3,
-          4,
-          1
-        ],
-        "affiliations": [
-          "University of Rochester",
-          "University of Pennsylvania",
-          "Duke University",
-          "QuEra"
+        "equal_contribution": [
+          "Liuyuan Jiang",
+          "Daiyuan Li"
         ]
       },
       {
@@ -131,7 +122,11 @@
         "venue": "NeurIPS 2026 IAB Workshop",
         "url": "https://arxiv.org/abs/2608.28399",
         "project": "retailagent",
-        "venue_url": "https://iab-agents.github.io/"
+        "venue_url": "https://iab-agents.github.io/",
+        "equal_contribution": [
+          "Yupeng Zhang",
+          "Liuyuan Jiang"
+        ]
       }
     ]
   },

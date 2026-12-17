@@ -112,7 +112,7 @@
 
   .home-publications__authors strong { color: var(--publication-ink); }
 
-  p.home-publications__affiliations, .home-publications__links {
+  .home-publications__links {
     display: flex;
     flex-wrap: wrap;
     gap: .12rem .6rem;
