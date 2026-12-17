@@ -1,0 +1,202 @@
+[
+  {
+    "kind": "conference",
+    "heading": "Conference papers",
+    "papers": [
+      {
+        "id": "bigap",
+        "title": "Bilevel Optimization with Discrete Submodular Lower Levels",
+        "authors": [
+          "Liuyuan Jiang",
+          "Daiyuan Li",
+          "Chen-Chia Chang",
+          "Wan-Hsuan Lin",
+          "Lisha Chen"
+        ],
+        "venue": "ICLR 2027",
+        "url": "https://openreview.net/forum?id=gvdDKcsWdu",
+        "project": "bigap",
+        "status": "Accepted",
+        "venue_url": "https://openreview.net/forum?id=gvdDKcsWdu",
+        "pdf": "https://openreview.net/pdf?id=gvdDKcsWdu",
+        "profiles": [
+          "https://openreview.net/profile?id=~Liuyuan_Jiang1",
+          "https://openreview.net/profile?id=~Daiyuan_Li3",
+          "https://openreview.net/profile?id=~Chen-Chia_Chang1",
+          "https://openreview.net/profile?id=~Wan-Hsuan_Lin1",
+          "https://openreview.net/profile?id=~Lisha_Chen1"
+        ],
+        "affiliation_numbers": [
+          1,
+          2,
+          3,
+          4,
+          1
+        ],
+        "affiliations": [
+          "University of Rochester",
+          "University of Pennsylvania",
+          "Duke University",
+          "QuEra"
+        ]
+      },
+      {
+        "id": "surf",
+        "title": "SURF: Steering the Scalarization Weight to Uniformly Traverse the Pareto Front",
+        "authors": [
+          "Liuyuan Jiang",
+          "Chentong Huang",
+          "Lisha Chen"
+        ],
+        "venue": "NeurIPS 2026",
+        "url": "https://arxiv.org/abs/2605.20619",
+        "project": "surf",
+        "code": "https://github.com/Liuyuan999/MOO_Uniform_PF"
+      },
+      {
+        "id": "birq",
+        "title": "BiRQ: Bi-Level Self-Labeling Random Quantization for Self-Supervised Speech Recognition",
+        "authors": [
+          "Liuyuan Jiang",
+          "Xiaodong Cui",
+          "Brian Kingsbury",
+          "Tianyi Chen",
+          "Lisha Chen"
+        ],
+        "venue": "ICASSP 2026",
+        "url": "https://arxiv.org/abs/2509.15430",
+        "project": "birq",
+        "venue_url": "https://ieeexplore.ieee.org/abstract/document/11461970"
+      },
+      {
+        "id": "pbgd-free",
+        "title": "Beyond Value Functions: Single-Loop Bilevel Optimization under Flatness Conditions",
+        "authors": [
+          "Liuyuan Jiang",
+          "Quan Xiao",
+          "Lisha Chen",
+          "Tianyi Chen"
+        ],
+        "venue": "NeurIPS 2025",
+        "url": "https://arxiv.org/abs/2507.20400",
+        "project": "pbgd-free",
+        "code": "https://github.com/Liuyuan999/PBGD_Free",
+        "venue_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4aa5e0b33e6f774c0d34ab2e1bc3bced-Abstract-Conference.html"
+      },
+      {
+        "id": "smoothness",
+        "title": "Improved Analysis of Penalty-Based Methods for Bilevel Optimization with Coupled Constraints",
+        "authors": [
+          "Liuyuan Jiang",
+          "Quan Xiao",
+          "Tianyi Chen"
+        ],
+        "venue": "EUSIPCO 2025",
+        "url": "https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0001183.pdf",
+        "project": "smoothness",
+        "venue_url": "https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0001183.pdf"
+      },
+      {
+        "id": "blocc",
+        "title": "A Primal-Dual-Assisted Penalty Approach to Bilevel Optimization with Coupled Constraints",
+        "authors": [
+          "Liuyuan Jiang",
+          "Quan Xiao",
+          "Victor M. Tenorio",
+          "Fernando Real-Rojas",
+          "Antonio G. Marques",
+          "Tianyi Chen"
+        ],
+        "venue": "NeurIPS 2024",
+        "url": "https://arxiv.org/abs/2406.10148",
+        "project": "blocc",
+        "code": "https://github.com/Liuyuan999/Penalty_Based_Lagrangian_Bilevel_Tianyi_Chen-s_Lab",
+        "venue_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/acccb791886d5d811fe4e16e98c26633-Abstract-Conference.html"
+      }
+    ]
+  },
+  {
+    "kind": "workshop",
+    "heading": "Workshop papers",
+    "papers": [
+      {
+        "id": "retailagent",
+        "title": "RetailAgent: Structured Adverse Timing in Self-Conditioned Multimodal LLM Trading Agents",
+        "authors": [
+          "Yupeng Zhang",
+          "Liuyuan Jiang",
+          "Hongyi Huang",
+          "Bingheng Li",
+          "Lisha Chen"
+        ],
+        "venue": "NeurIPS 2026 IAB Workshop",
+        "url": "https://arxiv.org/abs/2608.28399",
+        "project": "retailagent",
+        "venue_url": "https://iab-agents.github.io/"
+      }
+    ]
+  },
+  {
+    "kind": "preprint",
+    "heading": "Preprints",
+    "papers": [
+      {
+        "id": "auto-birq",
+        "title": "Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL",
+        "authors": [
+          "Liuyuan Jiang",
+          "Xiaodong Cui",
+          "Brian Kingsbury",
+          "Tianyi Chen",
+          "Lisha Chen"
+        ],
+        "venue": "Preprint · 2026",
+        "arxiv_id": "2612.00731",
+        "url": "https://arxiv.org/abs/2612.00731"
+      },
+      {
+        "id": "surface",
+        "title": "SURFACE: Preference Distribution Matching on Pareto Fronts via Scalarization Steering",
+        "authors": [
+          "Liuyuan Jiang",
+          "Prasanna Sattigeri",
+          "Lisha Chen"
+        ],
+        "venue": "Preprint · 2026",
+        "url": "https://arxiv.org/abs/2611.17484",
+        "arxiv_id": "2611.17484"
+      },
+      {
+        "id": "speech-pareto",
+        "title": "Preference-Aware Pareto Steering for Multi-Task Speech LLMs",
+        "authors": [
+          "Liuyuan Jiang",
+          "Vishal Sunder",
+          "Samuel Thomas",
+          "Brian Kingsbury",
+          "Jeff Kuo",
+          "Lisha Chen",
+          "George Saon"
+        ],
+        "venue": "Preprint · 2026",
+        "arxiv_id": "2610.27200",
+        "url": "https://arxiv.org/abs/2610.27200"
+      },
+      {
+        "id": "efficient-penalty",
+        "title": "Efficient Penalty-Based Bilevel Methods: Improved Analysis, Novel Updates, and Flatness Condition",
+        "authors": [
+          "Liuyuan Jiang",
+          "Quan Xiao",
+          "Lisha Chen",
+          "Tianyi Chen"
+        ],
+        "venue": "Preprint · 2025",
+        "url": "https://arxiv.org/abs/2511.16796",
+        "project": "efficient-penalty",
+        "code": "https://github.com/Liuyuan999/PBGD_Free",
+        "arxiv_id": "2511.16796"
+      }
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+{% assign collection_url = "https://liuyuan999.github.io/liuyuan-research-site/" %}
+<section class="home-publications" aria-labelledby="publications-heading">
+  <span class="anchor" id="-publications"></span>
+  <header class="home-publications__header">
+    <h1 id="publications-heading">Publications</h1>
+    <a class="home-publications__collection" href="{{ collection_url }}#papers">Full research collection</a>
+  </header>
+  {% for group in site.data.publications %}
+  <section class="home-publications__group" aria-labelledby="publications-{{ group.kind }}">
+    <h2 id="publications-{{ group.kind }}">{{ group.heading | escape }}</h2>
+    <ul class="home-publications__list">
+      {% for paper in group.papers %}
+      <li id="publication-{{ paper.id }}" class="home-publications__paper{% if paper.status == 'Accepted' %} home-publications__paper--accepted{% endif %}">
+        <div class="home-publications__record">
+          {% if paper.venue_url %}
+          <a class="home-publications__venue home-publications__venue--{{ group.kind }}" href="{{ paper.venue_url | escape }}">{{ paper.venue | escape }}</a>
+          {% else %}
+          <span class="home-publications__venue home-publications__venue--{{ group.kind }}">{{ paper.venue | escape }}</span>
+          {% endif %}
+          {% if paper.status %}<span class="home-publications__status">{{ paper.status | escape }}</span>{% endif %}
+          {% if paper.arxiv_id %}<span class="home-publications__status">arXiv:{{ paper.arxiv_id | escape }}</span>{% endif %}
+        </div>
+        <div class="home-publications__description">
+          <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
+          <p class="home-publications__authors">
+          {%- for name in paper.authors -%}
+            {%- assign profile = paper.profiles[forloop.index0] -%}
+            {%- assign affiliation = paper.affiliation_numbers[forloop.index0] -%}
+            {%- capture author -%}
+              {%- if name == "Liuyuan Jiang" -%}<strong>{{ name | escape }}</strong>{%- else -%}{{ name | escape }}{%- endif -%}
+            {%- endcapture -%}
+            {%- if profile -%}<a href="{{ profile | escape }}">{{ author }}</a>{%- else -%}{{ author }}{%- endif -%}
+            {%- if affiliation -%}<sup>{{ affiliation }}</sup>{%- endif -%}
+            {%- unless forloop.last -%}, {% endunless -%}
+          {%- endfor -%}
+          </p>
+          {% if paper.affiliations %}
+          <p class="home-publications__affiliations">
+            {% for affiliation in paper.affiliations %}<span><sup>{{ forloop.index }}</sup> {{ affiliation | escape }}</span>{% endfor %}
+          </p>
+          {% endif %}
+          {% if paper.project or paper.pdf or paper.code %}
+          <div class="home-publications__links">
+            {% if paper.project %}<a href="{{ collection_url }}papers/{{ paper.project }}/">Project page</a>{% endif %}
+            {% if paper.pdf %}<a href="{{ paper.pdf | escape }}">Download PDF</a>{% endif %}
+            {% if paper.code %}<a href="{{ paper.code | escape }}">Code</a>{% endif %}
+          </div>
+          {% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</section>

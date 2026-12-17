@@ -44,44 +44,7 @@ My research focuses on **bilevel optimization** and **multi-objective learning**
 
 </details>
 
-<span class="anchor" id="-publications"></span>
-
-# Publications
-
-### Bilevel Optimization with Discrete Submodular Lower Levels
-
-[**Liuyuan Jiang**](https://openreview.net/profile?id=~Liuyuan_Jiang1)<sup>1</sup>, [Daiyuan Li](https://openreview.net/profile?id=~Daiyuan_Li3)<sup>2</sup>, [Chen-Chia Chang](https://openreview.net/profile?id=~Chen-Chia_Chang1)<sup>3</sup>, [Wan-Hsuan Lin](https://openreview.net/profile?id=~Wan-Hsuan_Lin1)<sup>4</sup>, [Lisha Chen](https://openreview.net/profile?id=~Lisha_Chen1)<sup>1</sup><br>
-<sup>1</sup> University of Rochester · <sup>2</sup> University of Pennsylvania · <sup>3</sup> Duke University · <sup>4</sup> QuEra
-
-**ICLR 2027** · [Project page](https://liuyuan999.github.io/liuyuan-research-site/papers/bigap/) · [Download PDF](https://openreview.net/pdf?id=gvdDKcsWdu) · [OpenReview](https://openreview.net/forum?id=gvdDKcsWdu)
-
-**SURF: Steering the Scalarization Weight to Uniformly Traverse the Pareto Front**<br>
-**Liuyuan Jiang**, Chentong Huang, Lisha Chen<br>
-NeurIPS 2026 · [Paper](https://arxiv.org/abs/2605.20619) · [Project page](https://liuyuan999.github.io/liuyuan-research-site/papers/surf/)
-
-**BiRQ: Bi-Level Self-Labeling Random Quantization for Self-Supervised Speech Recognition**<br>
-**Liuyuan Jiang**, Xiaodong Cui, Brian Kingsbury, Tianyi Chen, Lisha Chen<br>
-ICASSP 2026 · [Paper](https://arxiv.org/abs/2509.15430) · [Project page](https://liuyuan999.github.io/liuyuan-research-site/papers/birq/)
-
-**Beyond Value Functions: Single-Loop Bilevel Optimization under Flatness Conditions**<br>
-**Liuyuan Jiang**, Quan Xiao, Lisha Chen, Tianyi Chen<br>
-NeurIPS 2025 · [Paper](https://arxiv.org/abs/2507.20400) · [Project page](https://liuyuan999.github.io/liuyuan-research-site/papers/pbgd-free/)
-
-**Improved Analysis of Penalty-Based Methods for Bilevel Optimization with Coupled Constraints**<br>
-**Liuyuan Jiang**, Quan Xiao, Tianyi Chen<br>
-EUSIPCO 2025 · [Paper](https://eurasip.org/Proceedings/Eusipco/Eusipco2025/pdfs/0001183.pdf) · [Project page](https://liuyuan999.github.io/liuyuan-research-site/papers/smoothness/)
-
-**A Primal-Dual-Assisted Penalty Approach to Bilevel Optimization with Coupled Constraints**<br>
-**Liuyuan Jiang**, Quan Xiao, Victor M. Tenorio, Fernando Real-Rojas, Antonio G. Marques, Tianyi Chen<br>
-NeurIPS 2024 · [Paper](https://arxiv.org/abs/2406.10148) · [Project page](https://liuyuan999.github.io/liuyuan-research-site/papers/blocc/)
-
-## Selected preprints
-
-**Efficient Penalty-Based Bilevel Methods: Improved Analysis, Novel Updates, and Flatness Condition**<br>
-**Liuyuan Jiang**, Quan Xiao, Lisha Chen, Tianyi Chen<br>
-2025 · [Preprint](https://arxiv.org/abs/2511.16796) · [Project page](https://liuyuan999.github.io/liuyuan-research-site/papers/efficient-penalty/)
-
-[Full research collection](https://liuyuan999.github.io/liuyuan-research-site/#papers)
+{% include publications.html %}
 
 <span class="anchor" id="-honors-and-awards"></span>
 
